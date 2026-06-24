@@ -228,10 +228,6 @@
 # 또한, 데이터의 맨 앞과 맨 뒤에는 전송 과정에서 생긴 에러 코드("ERROR_START", "ERROR_END")가 포함되어 있습니다.
 
 # 원본 데이터 (1차원 리스트)
-raw_data = ["ERROR_START", "품절", "자전거", "판매중", "텐트", "품절", "캠핑의자", "판매중", "텀블러", "ERROR_END"]
 
-clean_data = raw_data[1:-1]
-products = clean_data[1::2]
 
-print(products)
 
