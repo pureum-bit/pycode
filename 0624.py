@@ -174,24 +174,3 @@
 # print(f"최종 결과: {midterm}")
 
 # =========================================================
-# class 클래스명 :
-#   def __init__(self, a, b):
-#     속성1 = a
-#     속성2 = b
-#
-#   def 메서드1():
-#     def 메서드2():
-#
-# 객체이름 = 클래스이름()
-# =========================================================
-
-# class Car:
-#     def __init__(self, brand, color):
-#         self.brand = brand
-#         self.color = color
-#
-# my_car = Car('현대', 'blue')
-# your_car = Car("기아", "빨간색")
-#
-# print(my_car.brand, my_car.color)
-# print(your_car.brand, your_car.color)
